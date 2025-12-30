@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ファーストキャリア診断 - デモ版</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-50 via-white to-indigo-50">
+    <div id="app"></div>
+
+    <script>
+        // このファイルは静的HTMLデモ版です
+        // 実際の動作版を見るには、以下の手順が必要です
+    </script>
+
+    <div class="min-h-screen flex items-center justify-center p-8">
+        <div class="max-w-4xl bg-white rounded-lg shadow-2xl p-8 md:p-12">
+            <div class="text-center mb-8">
+                <h1 class="text-4xl font-bold text-gray-900 mb-4">
+                    ⚠️ 動作版を見るには
+                </h1>
+                <p class="text-xl text-gray-600 mb-6">
+                    このプロジェクトはNext.js（Reactフレームワーク）で作られているため、<br>
+                    プレビューするにはNode.js環境が必要です。
+                </p>
+            </div>
+
+            <div class="bg-blue-50 border-l-4 border-blue-600 p-6 mb-8">
+                <h2 class="text-2xl font-bold text-blue-900 mb-4">📱 最も簡単な方法（推奨）</h2>
+                <ol class="space-y-3 text-blue-800">
+                    <li class="flex items-start gap-3">
+                        <span class="font-bold">1.</span>
+                        <div>
+                            <strong>Vercelに無料デプロイ</strong>
+                            <p class="text-sm mt-1">Vercelアカウント（無料）を作成し、このプロジェクトをGitHubにアップロード後、Vercelと連携するだけで公開URLが発行されます</p>
+                            <a href="https://vercel.com" target="_blank" class="text-blue-600 underline text-sm">→ vercel.com</a>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="bg-green-50 border-l-4 border-green-600 p-6 mb-8">
+                <h2 class="text-2xl font-bold text-green-900 mb-4">💻 ローカルで動かす方法</h2>
+                <ol class="space-y-4 text-green-800">
+                    <li class="flex items-start gap-3">
+                        <span class="font-bold">1.</span>
+                        <div>
+                            <strong>Node.jsをインストール</strong>
+                            <p class="text-sm mt-1">公式サイトから最新版（LTS）をダウンロードしてインストール</p>
+                            <a href="https://nodejs.org" target="_blank" class="text-green-600 underline text-sm">→ nodejs.org</a>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="font-bold">2.</span>
+                        <div>
+                            <strong>コマンドを実行</strong>
+                            <pre class="bg-gray-800 text-green-400 p-4 rounded mt-2 text-sm overflow-x-auto">
+# プロジェクトフォルダを開く
+cd (プロジェクトのパス)
+
+# 必要なパッケージをインストール
+npm install
+
+# 開発サーバーを起動
+npm run dev</pre>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="font-bold">3.</span>
+                        <div>
+                            <strong>ブラウザで開く</strong>
+                            <p class="text-sm mt-1">ブラウザで <code class="bg-gray-200 px-2 py-1 rounded">http://localhost:3000</code> を開く</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="bg-amber-50 border-l-4 border-amber-600 p-6 mb-8">
+                <h2 class="text-2xl font-bold text-amber-900 mb-4">🎯 プロジェクトの内容</h2>
+                <ul class="space-y-2 text-amber-800 text-sm">
+                    <li>✅ 大学生向けファーストキャリア診断サービス</li>
+                    <li>✅ 21問の質問から8つの変数を算出</li>
+                    <li>✅ 7つのクラスターに分類</li>
+                    <li>✅ 14職業のマッチング結果を表示</li>
+                    <li>✅ 各職業に2〜3の役割を用意</li>
+                    <li>✅ 「才能判定ではなく消耗しやすさ」の考え方を徹底</li>
+                </ul>
+            </div>
+
+            <div class="bg-gray-50 border-l-4 border-gray-600 p-6">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4">📁 ファイル構成</h2>
+                <pre class="text-xs bg-gray-800 text-gray-200 p-4 rounded overflow-x-auto">
+first-career-diagnosis/
+├── app/                     ← 画面ファイル
+│   ├── page.tsx            ← トップページ
+│   ├── diagnosis/          ← 診断画面
+│   ├── result/             ← 結果画面
+│   ├── jobs/               ← 職業詳細
+│   └── api/                ← APIルート
+├── data/                    ← データファイル
+│   ├── questions.ts        ← 21問の質問
+│   ├── jobs.ts             ← 14職業データ
+│   └── clusters.ts         ← 7クラスター
+├── lib/
+│   └── diagnosis.ts        ← 診断ロジック
+├── types/
+│   └── index.ts            ← 型定義
+├── package.json            ← 依存関係
+└── README.md               ← 詳細説明</pre>
+            </div>
+
+            <div class="mt-8 text-center">
+                <p class="text-gray-600 mb-4">
+                    詳しい手順は <strong>README.md</strong> をご覧ください
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <a href="https://vercel.com" target="_blank" 
+                       class="bg-black text-white px-6 py-3 rounded-lg font-semibold hover:bg-gray-800 transition">
+                        Vercelで公開する（推奨）
+                    </a>
+                    <a href="https://nodejs.org" target="_blank"
+                       class="bg-green-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 transition">
+                        Node.jsをダウンロード
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-gray-200">
+                <h3 class="text-lg font-bold text-gray-900 mb-3">❓ よくある質問</h3>
+                <div class="space-y-4 text-sm">
+                    <div>
+                        <p class="font-semibold text-gray-900">Q: プログラミングの知識がなくても使えますか？</p>
+                        <p class="text-gray-600">A: はい。Vercelを使えば、コードを書かずに公開できます。GitHubアカウントとVercelアカウント（両方無料）があれば、クリックだけでOKです。</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-900">Q: 費用はかかりますか？</p>
+                        <p class="text-gray-600">A: いいえ。Vercelの無料プランで十分動作します。Node.jsも無料です。</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-900">Q: どのくらい時間がかかりますか？</p>
+                        <p class="text-gray-600">A: Vercelなら5〜10分、ローカル環境なら10〜15分程度です。</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-900">Q: スマホでも見られますか？</p>
+                        <p class="text-gray-600">A: はい。レスポンシブデザインなので、スマホ・タブレット・PCすべてで見やすく表示されます。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-gray-100 py-6 text-center text-gray-600 text-sm">
+        <p>© 2024 ファーストキャリア診断. All rights reserved.</p>
+        <p class="mt-2">このデモページは説明用です。実際のアプリを見るには上記の方法をご利用ください。</p>
+    </footer>
+</body>
+</html>
